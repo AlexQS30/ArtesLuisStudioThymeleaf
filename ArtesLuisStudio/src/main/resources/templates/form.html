@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout :: layout(titulo=${titulo}, contenido=~{::#main-content})}">
+
+<body>
+
+    <div id="main-content">
+        <h1 class="mb-4" th:text="${titulo}"></h1>
+
+        <div class="card">
+            <div class="card-body">
+                <form th:action="@{/form}" th:object="${artista}" method="post">
+                    
+                    <input type="hidden" th:field="*{id}" />
+
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" th:field="*{nombre}" placeholder="Nombre del artista" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="apellido" class="form-label">Apellido</label>
+                        <input type="text" class="form-control" th:field="*{apellido}" placeholder="Apellido del artista" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" th:field="*{email}" placeholder="email@dominio.com" required>
+                    </div>
+                    
+                    <hr>
+                    <button type="submit" class="btn btn-primary">Guardar Artista</button>
+                    <a th:href="@{/list}" class="btn btn-secondary">Cancelar</a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout :: layout(titulo=${titulo}, contenido=~{::#main-content})}">
+
+<body>
+
+    <div id="main-content">
+        <h1 class="mb-4" th:text="${titulo}"></h1>
+
+        <a th:href="@{/form}" class="btn btn-primary mb-3">Crear Artista</a>
+
+        <div class="card">
+            <div class="card-body">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Id</th>
+                            <th>Nombre</th>
+                            <th>Apellido</th>
+                            <th>Email</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr th:each="artista : ${artistas}">
+                            <td th:text="${artista.id}"></td>
+                            <td th:text="${artista.nombre}"></td>
+                            <td th:text="${artista.apellido}"></td>
+                            <td th:text="${artista.email}"></td>
+                            <td>
+                                <a th:href="@{/form/{id}(id=${artista.id})}" class="btn btn-warning btn-sm">Editar</a>
+                                <a th:href="@{/eliminar/{id}(id=${artista.id})}" class="btn btn-danger btn-sm" onclick="return confirm('¿Estás seguro de que quieres eliminar a este artista?');">Eliminar</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

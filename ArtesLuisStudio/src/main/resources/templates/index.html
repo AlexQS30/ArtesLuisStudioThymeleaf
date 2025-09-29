@@ -1,26 +1,18 @@
 <!DOCTYPE html>
-<html lang="es" xmlns:th="http://www.thymeleaf.org">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Artes Luis Studio</title>
-    <link rel="stylesheet" th:href="@{/css/styles.css}" />
-</head>
-<body id="inicio">
-    <div class="video-container">
-        <video autoplay muted loop playsinline>
-            <source th:src="@{/img/video.mp4}" type="video/mp4" />
-        </video>
-    </div>
-    <div class="content visible">
-        <h1>Bienvenido a Artes Luis Studio</h1>
-        <p>Transformamos ideas en diseños gráficos de impacto para que tu marca destaque.</p>
-        <a th:href="@{/nosotros}" class="btn-conoce-mas">Conoce más</a>
-    </div>
-    <footer class="footer-nosotros">
-        <div class="footer-center">
-            <p>&copy; 2025 Artes Luis Studio. Todos los derechos reservados.</p>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+    th:replace="~{layout :: layout(titulo='Bienvenido a Artes Luis Studio', contenido=~{::#main-content})}">
+
+<body>
+
+    <div id="main-content">
+        <div class="p-5 mb-4 bg-light rounded-3">
+            <div class="container-fluid py-5">
+                <h1 class="display-5 fw-bold">¡Bienvenido a Artes Luis Studio!</h1>
+                <p class="col-md-8 fs-4">La plataforma definitiva para gestionar a los artistas de nuestro estudio. Navega, crea y administra con facilidad.</p>
+                <a th:href="@{/list}" class="btn btn-primary btn-lg" role="button">Ver Lista de Artistas</a>
+            </div>
         </div>
-    </footer>
+    </div>
+
 </body>
 </html>

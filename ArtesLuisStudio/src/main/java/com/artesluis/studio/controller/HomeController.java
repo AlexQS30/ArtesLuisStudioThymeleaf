@@ -1,4 +1,4 @@
-package com.artesluis.ArtesLuisStudio.controller;
+package com.artesluis.studio.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
