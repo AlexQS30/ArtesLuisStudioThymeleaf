@@ -1,0 +1,95 @@
+/* RESET GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* VIDEO DE FONDO */
+#inicio {
+  position: relative;
+  min-height: 100vh;
+}
+
+.video-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+}
+
+/* CONTENIDO ENCIMA DEL VIDEO */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #2f0b0b;
+  font-size: 1.5rem;
+  max-width: 80%;
+  opacity: 1; /* Visibilidad corregida */
+  animation: fadeIn 2s ease forwards;
+}
+
+.content h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* BOTÓN CONOCE MÁS */
+.btn-conoce-mas {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #f97316;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-conoce-mas:hover {
+  background-color: #ea580c;
+  transform: scale(1.05);
+}
+
+/* PIE DE PÁGINA */
+.footer-nosotros {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}

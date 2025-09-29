@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Artes Luis Studio - Misión y Visión</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" th:href="@{/css/mision.css}" />
+</head>
+<body class="mision-page">
+    <nav class="sidebar">
+        <a th:href="@{/}">Inicio</a>
+        <a th:href="@{/nosotros}">Nosotros</a>
+        <a th:href="@{/mision}" class="active">Misión - Visión</a>
+        <a th:href="@{/portafolio}">Portafolio</a>
+        <a th:href="@{/planes}">Planes</a>
+        <a th:href="@{/contacto}">Contacto</a>
+    </nav>
+    <main class="mision-content">
+        <div class="mision-layout">
+            <div class="mision-text">
+                <h2>Misión</h2>
+                <p>Brindar soluciones visuales únicas y personalizadas que destaquen en un entorno competitivo, ofreciendo a nuestros clientes calidad y creatividad.</p>
+            </div>
+            <div class="mision-logo">
+                <img th:src="@{/img/logo-misión.png}" alt="Logo Misión y Visión" />
+            </div>
+            <div class="vision-text">
+                <h2>Visión</h2>
+                <p>Ser reconocidos como un estudio creativo de referencia por nuestras innovaciones, diferenciación y compromiso en el mercado visual digital.</p>
+            </div>
+        </div>
+    </main>
+    <footer class="footer-nosotros">
+        <div class="footer-main">
+            <p>&copy; 2025 Artes Luis Studio. Todos los derechos reservados.</p>
+            <div class="footer-logos">
+                <a href="https://wa.me/51940545860" target="_blank" class="whatsapp-link">
+                    <img th:src="@{/img/logo-whatsapp.png}" alt="WhatsApp" />
+                    <span>Chatea con nosotros</span>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61578174790494" target="_blank">
+                    <img th:src="@{/img/logo-facebook.png}" alt="Facebook" />
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function toggleMenu() {
+            document.querySelector('nav.sidebar').classList.toggle('active');
+        }
+    </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

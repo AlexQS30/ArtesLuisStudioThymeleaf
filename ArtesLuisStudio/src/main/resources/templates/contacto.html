@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | Artes Luis Studio</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/contacto.css}" />
+</head>
+<body class="contacto-page">
+    <div class="navbar-toggle" onclick="toggleMenu()">☰</div>
+    <nav class="sidebar">
+        <a th:href="@{/}">Inicio</a>
+        <a th:href="@{/nosotros}">Nosotros</a>
+        <a th:href="@{/mision}">Misión - Visión</a>
+        <a th:href="@{/portafolio}">Portafolio</a>
+        <a th:href="@{/planes}">Planes</a>
+        <a th:href="@{/contacto}" class="active">Contacto</a>
+    </nav>
+    <main class="contacto-content">
+        <h1>Contáctanos</h1>
+        <p>Estamos listos para ayudarte. Completa el formulario o escríbenos directamente.</p>
+        
+        <div th:if="${param.exito}" class="alert alert-success">
+            ¡Tu mensaje ha sido enviado con éxito!
+        </div>
+
+        <form th:action="@{/contacto/enviar}" method="POST" class="formulario-contacto">
+            <label for="nombres">Nombres:</label>
+            <input type="text" id="nombres" name="nombres" required />
+
+            <label for="celular">Número de Celular:</label>
+            <input type="tel" id="celular" name="celular" pattern="[0-9]{9}" placeholder="Ej: 940545860" required />
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="plan">Selecciona un plan:</label>
+            <select id="plan" name="plan" required>
+                <option value="" disabled selected>-- Selecciona un plan --</option>
+                <option value="Plan Básico">Plan Básico</option>
+                <option value="Plan Estándar">Plan Estándar</option>
+                <option value="Plan Premium">Plan Premium</option>
+                <option value="Necesito Mayor Información">Necesito Mayor Información</option>
+            </select>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+
+        <div class="contacto-redes">
+            <a href="https://wa.me/51940545860" target="_blank" class="whatsapp">
+                <img th:src="@{/img/logo-whatsapp.png}" alt="WhatsApp">
+                <span>Chatea con nosotros</span>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61578174790494" target="_blank" class="facebook">
+                <img th:src="@{/img/logo-facebook.png}" alt="Facebook">
+                <span>Facebook</span>
+            </a>
+        </div>
+    </main>
+    <footer class="footer-nosotros">
+        <div class="footer-center">
+            &copy; 2025 Artes Luis Studio. Todos los derechos reservados.
+        </div>
+    </footer>
+    <script>
+        function toggleMenu() {
+            document.querySelector('nav.sidebar').classList.toggle('active');
+        }
+    </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

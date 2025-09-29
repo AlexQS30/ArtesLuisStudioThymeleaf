@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Artes Luis Studio - Nosotros</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" th:href="@{/css/nosotros.css}" />
+</head>
+<body class="nosotros-page">
+    <div class="navbar-toggle" onclick="toggleMenu()">☰</div>
+    <nav class="sidebar">
+        <a th:href="@{/}">Inicio</a>
+        <a th:href="@{/nosotros}" class="active">Nosotros</a>
+        <a th:href="@{/mision}">Misión - Visión</a>
+        <a th:href="@{/portafolio}">Portafolio</a>
+        <a th:href="@{/planes}">Planes</a>
+        <a th:href="@{/contacto}">Contacto</a>
+    </nav>
+    <main class="nosotros-content">
+        <section class="about-section">
+            <h1>¿Quiénes Somos?</h1>
+            <p>Brindamos soluciones visuales únicas y personalizadas que destacan en nuestro entorno digital competitivo, ofreciendo a nuestros clientes un compromiso de calidad en cada proyecto y el poder de resonar con su audiencia.</p>
+            <p>Somos reconocidos como un estudio creativo de referencia por permanentes innovaciones que buscan diferenciarnos en el mercado, y a través de un enfoque innovador y estratégico.</p>
+        </section>
+        <section class="team-section">
+            <h2>Conoce a Nuestro Equipo</h2>
+            <div class="team-container row">
+                <article class="team-member col-md-4">
+                    <img th:src="@{/img/cliente1.jpg}" alt="Luis Ñiquen" loading="lazy" class="img-fluid" />
+                    <h4>Luis Ñiquen</h4>
+                    <p>Diseñador Gráfico</p>
+                </article>
+                <article class="team-member col-md-4">
+                    <img th:src="@{/img/cliente2.jpg}" alt="Rosa" loading="lazy" class="img-fluid" />
+                    <h4>Rosa Llontop</h4>
+                    <p>Diseñadora Gráfica</p>
+                </article>
+                <article class="team-member col-md-4">
+                    <img th:src="@{/img/cliente3.jpg}" alt="Marjorie" loading="lazy" class="img-fluid" />
+                    <h4>Marjorie</h4>
+                    <p>Marketing Digital</p>
+                </article>
+            </div>
+        </section>
+        <section class="testimonials-section">
+            <h2>Lo que dicen nuestros clientes</h2>
+            <div class="testimonials-container row">
+                <article class="testimonial col-md-4">
+                    <div class="testimonial-content">
+                        <img th:src="@{/img/testimonial1.jpg}" alt="Cliente 1" class="testimonial-img img-fluid" />
+                        <p class="testimonial-text">"Gracias a Artes Luis Studio, nuestro logotipo refleja perfectamente la esencia de nuestra marca."</p>
+                        <h4>Cinthya Pérez</h4>
+                        <p>CEO de Empresa</p>
+                    </div>
+                </article>
+                <article class="testimonial col-md-4">
+                    <div class="testimonial-content">
+                        <img th:src="@{/img/testimonial2.jpg}" alt="Cliente 2" class="testimonial-img img-fluid" />
+                        <p class="testimonial-text">"La creatividad y el enfoque único que aportaron fue crucial para nuestro éxito. ¡Totalmente recomendados!"</p>
+                        <h4>Raúl Reque</h4>
+                        <p>Gerente de Marketing</p>
+                    </div>
+                </article>
+                <article class="testimonial col-md-4">
+                    <div class="testimonial-content">
+                        <img th:src="@{/img/testimonial3.jpg}" alt="Cliente 3" class="testimonial-img img-fluid" />
+                        <p class="testimonial-text">"Trabajar con ellos ha sido una experiencia maravillosa. Su atención al detalle y profesionalismo es excepcional."</p>
+                        <h4>Deyvi Cumpa</h4>
+                        <p>Gerente de Marketing</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-nosotros">
+        <div class="footer-main">
+            <p>&copy; 2025 Artes Luis Studio. Todos los derechos reservados.</p>
+            <div class="footer-logos">
+                <a href="https://wa.me/51940545860" target="_blank" class="whatsapp-link">
+                    <img th:src="@{/img/logo-whatsapp.png}" alt="WhatsApp" />
+                    <span>Chatea con nosotros</span>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61578174790494" target="_blank">
+                    <img th:src="@{/img/logo-facebook.png}" alt="Facebook" />
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function toggleMenu() {
+            document.querySelector('nav.sidebar').classList.toggle('active');
+        }
+    </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

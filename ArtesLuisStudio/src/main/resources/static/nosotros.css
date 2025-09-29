@@ -1,0 +1,397 @@
+/* RESET GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ------------------------
+   MENÚ LATERAL (SIDEBAR)
+------------------------- */
+nav.sidebar {
+  width: 260px;
+  background-color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  padding-top: 60px;
+  padding-left: 32px;
+  gap: 24px;
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.12);
+  z-index: 10;
+}
+
+nav.sidebar a {
+  color: #94a3b8;
+  font-weight: 600;
+  font-size: 17px;
+  text-decoration: none;
+  padding: 14px 16px;
+  border-radius: 0 14px 14px 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+nav.sidebar a:hover,
+nav.sidebar a.active {
+  background-color: #2563eb;
+  color: #f1f5f9;
+}
+
+/* ------------------------
+   NOSOTROS PAGE
+------------------------- */
+body.nosotros-page {
+  background: url('img/fondo-pinceladas.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin-left: 260px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+main.nosotros-content {
+  flex: 1;
+  padding: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-section h1 {
+  font-size: 2.8rem;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  color: #1e293b;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  max-width: 900px;
+}
+
+/* Equipo */
+.team-section {
+  margin-top: 60px;
+  width: 100%;
+}
+
+.team-section h2 {
+  font-size: 2rem;
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.team-member {
+  flex: 1 1 250px;
+  max-width: 300px;
+  background-color: rgba(255, 255, 255, 0.96);
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.team-member img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.team-member h4 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+.team-member p {
+  font-size: 1rem;
+  color: #475569;
+}
+
+
+/* Estilos para la sección de Testimonios */
+.testimonials-section {
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-top: 60px;
+}
+
+.testimonials-section h2 {
+    font-size: 2.5rem;
+    color: #2563eb;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* Contenedor de testimonios */
+.testimonials-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* Cada tarjeta de testimonio */
+.testimonial {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    flex: 1 1 300px; /* Asegura que las tarjetas tengan un tamaño mínimo adecuado */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Contenido del testimonio */
+.testimonial-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Imagen de cliente */
+.testimonial-img {
+    width: 120px; /* Aumento el tamaño de la imagen */
+    height: 120px; /* Aumento el tamaño de la imagen */
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #2563eb;
+    padding: 5px;
+}
+
+/* Texto del testimonio */
+.testimonial-text {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    max-width: 350px; /* Limito el tamaño máximo del texto para evitar que se vea muy amplio */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Nombre del cliente */
+.testimonial h4 {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+/* Cargo del cliente */
+.testimonial p {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+/* RESPONSIVE: Móviles */
+@media (max-width: 768px) {
+    .testimonials-container {
+        justify-content: center; /* Asegura que las tarjetas estén centradas */
+    }
+
+    .testimonial {
+        flex: 1 1 250px; /* En pantallas más pequeñas, ajusta el tamaño de las tarjetas */
+    }
+
+    .testimonial-img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .testimonials-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .testimonial-img {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+
+
+
+/* ------------------------
+   FOOTER - NOSOTROS
+------------------------- */
+.footer-nosotros {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 20px 40px;
+  border-top: 1px solid #e2e8f0;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.footer-left, .footer-center, .footer-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-left {
+  justify-content: flex-start;
+}
+
+.footer-right {
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.footer-right span {
+  font-size: 0.9rem;
+  color: #2563eb;
+}
+
+.footer-logos img {
+  height: 20px;
+}
+
+.footer-brand img {
+  height: 40px;
+  object-fit: contain;
+  margin-top: 10px;
+}
+
+/* ------------------------
+   RESPONSIVE
+------------------------- */
+@media screen and (max-width: 768px) {
+  nav.sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    padding: 20px;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  body.nosotros-page {
+    margin-left: 0;
+  }
+
+  .footer-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-nosotros {
+    padding: 30px 20px;
+  }
+
+  .team-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-member {
+    width: 90%;
+    max-width: 350px;
+  }
+
+  /* Menú hamburguesa */
+  .navbar-toggle {
+    display: block;
+    background-color: #2563eb;
+    color: white;
+    font-size: 24px;
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+
+  nav.sidebar.active {
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav.sidebar a {
+    padding: 10px;
+    text-align: center;
+  }
+
+  .team-member img {
+    height: 150px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .about-section h1 {
+    font-size: 2rem;
+  }
+
+  .about-section p {
+    font-size: 1rem;
+  }
+
+  .team-member {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .footer-nosotros {
+    padding: 20px 15px;
+  }
+
+  .footer-logos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav.sidebar {
+    display: none;
+  }
+}

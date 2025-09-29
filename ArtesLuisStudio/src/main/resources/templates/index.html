@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Artes Luis Studio</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" />
+</head>
+<body id="inicio">
+    <div class="video-container">
+        <video autoplay muted loop playsinline>
+            <source th:src="@{/img/video.mp4}" type="video/mp4" />
+        </video>
+    </div>
+    <div class="content visible">
+        <h1>Bienvenido a Artes Luis Studio</h1>
+        <p>Transformamos ideas en diseños gráficos de impacto para que tu marca destaque.</p>
+        <a th:href="@{/nosotros}" class="btn-conoce-mas">Conoce más</a>
+    </div>
+    <footer class="footer-nosotros">
+        <div class="footer-center">
+            <p>&copy; 2025 Artes Luis Studio. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

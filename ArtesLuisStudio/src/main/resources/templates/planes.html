@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artes Luis Studio - Planes</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" th:href="@{/css/planes.css}" />
+</head>
+<body class="planes-page">
+    <div class="navbar-toggle" onclick="toggleMenu()">☰</div>
+    <nav class="sidebar">
+        <a th:href="@{/}">Inicio</a>
+        <a th:href="@{/nosotros}">Nosotros</a>
+        <a th:href="@{/mision}">Misión - Visión</a>
+        <a th:href="@{/portafolio}">Portafolio</a>
+        <a th:href="@{/planes}" class="active">Planes</a>
+        <a th:href="@{/contacto}">Contacto</a>
+    </nav>
+    <main class="planes-content">
+        <h1>Nuestros Planes</h1>
+        <p>Elige el plan que mejor se adapte a tus necesidades.</p>
+        <div class="plans-container">
+            <div class="plan-card">
+                <div class="plan-title">Básico</div>
+                <div class="plan-price">S/ 150</div>
+                <ul class="plan-features">
+                    <li>1 Logotipo personalizado</li>
+                    <li>Entrega en 3 días</li>
+                    <li>1 Revisión gratuita</li>
+                </ul>
+                <a th:href="@{/contacto}" class="plan-btn">Elegir Plan</a>
+            </div>
+            <div class="plan-card">
+                <div class="plan-title">Estándar</div>
+                <div class="plan-price">S/ 300</div>
+                <ul class="plan-features">
+                    <li>3 Diseños de logotipo</li>
+                    <li>Entrega en 5 días</li>
+                    <li>3 Revisiones gratuitas</li>
+                </ul>
+                <a th:href="@{/contacto}" class="plan-btn">Elegir Plan</a>
+            </div>
+            <div class="plan-card">
+                <div class="plan-title">Premium</div>
+                <div class="plan-price">S/ 500</div>
+                <ul class="plan-features">
+                    <li>Diseño de identidad completa</li>
+                    <li>Entrega en 7 días</li>
+                    <li>Revisiones ilimitadas</li>
+                </ul>
+                <a th:href="@{/contacto}" class="plan-btn">Elegir Plan</a>
+            </div>
+        </div>
+    </main>
+    <footer class="footer-nosotros">
+        <div class="footer-main">
+            <p>&copy; 2025 Artes Luis Studio. Todos los derechos reservados.</p>
+            <div class="footer-logos">
+                <a href="https://wa.me/51940545860" target="_blank" class="whatsapp-link">
+                    <img th:src="@{/img/logo-whatsapp.png}" alt="WhatsApp" />
+                    <span>Chatea con nosotros</span>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61578174790494" target="_blank">
+                    <img th:src="@{/img/logo-facebook.png}" alt="Facebook" />
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function toggleMenu() {
+            document.querySelector('nav.sidebar').classList.toggle('active');
+        }
+    </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
